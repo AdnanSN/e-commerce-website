@@ -1,6 +1,6 @@
 # Abokichi Website Assignment
 
-This project is a website I built for an assignment. The goal was to take a design reference (Adobe XD screenshots) and turn it into a working, multi-page website using code.
+This project is a website I built for an assignment. The goal was to take a design reference and turn it into a working, multi-page website using code.
 
 ## The Task
 I was given a set of design images for a food product website called "Abokichi." My job was to:
