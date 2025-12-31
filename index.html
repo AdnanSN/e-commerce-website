@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abokichi - Home</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="left">
+        <select id="currency-select">
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="INR">INR</option>
+        </select>
+        <span><i class="fas fa-map-marker-alt"></i> Stores</span>
+      </div>
+      <div class="right">
+        <span>Login / Register</span>
+      </div>
+    </div>
+
+    <nav>
+      <div class="logo">ABOKICHI</div>
+      <ul class="nav-links">
+        <li>
+          <a href="products.html">Shop <i class="fas fa-chevron-down"></i></a>
+        </li>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Recipes</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <i class="fas fa-search"></i>
+        <i class="far fa-heart"></i>
+        <a href="cart.html" class="cart-icon">
+          <i class="fas fa-shopping-bag"></i>
+          <span id="cart-count">0</span>
+        </a>
+      </div>
+    </nav>
+
+    <div class="main-content-wrapper">
+      <header class="hero">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1>Nourish Yourself with MISO Goodness</h1>
+            <a href="products.html" class="btn-primary">Shop now</a>
+            <p style="margin-top: 15px; font-size: 14px">
+              <strong>Free shipping</strong> within the US for orders of $54 or
+              more
+            </p>
+          </div>
+          <div class="hero-image">
+            <img
+              src="images/home.jpg"
+              alt="Hero Food"
+            />
+          </div>
+        </div>
+      </header>
+    </div>
+
+    <div class="features-bar">
+      <span><i class="fas fa-check-circle"></i> Vegan</span>
+      <span><i class="fas fa-check-circle"></i> KETO-friendly</span>
+      <span><i class="fas fa-check-circle"></i> Non-GMO</span>
+      <span><i class="fas fa-check-circle"></i> Organic miso</span>
+      <span><i class="fas fa-check-circle"></i> Gluten-Free</span>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

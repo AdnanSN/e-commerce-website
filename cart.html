@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abokichi - Your Cart</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="logo"><a href="index.html">ABOKICHI</a></div>
+      <ul class="nav-links">
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="#">Our Story</a></li>
+      </ul>
+      <div class="nav-icons">
+        <a href="cart.html" class="cart-icon">
+          <i class="fas fa-shopping-bag"></i>
+          <span id="cart-count">0</span>
+        </a>
+      </div>
+    </nav>
+
+    <div class="main-content-wrapper container">
+      <h1 style="margin: 30px 0">Your Shopping Cart</h1>
+
+      <div id="cart-container"></div>
+    </div>
+
+    <div class="features-bar">
+      <span><i class="fas fa-check-circle"></i> Vegan</span>
+      <span><i class="fas fa-check-circle"></i> KETO-friendly</span>
+      <span><i class="fas fa-check-circle"></i> Secure Checkout</span>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+      window.addEventListener("DOMContentLoaded", () => {
+        renderCartPage();
+      });
+    </script>
+  </body>
+</html>

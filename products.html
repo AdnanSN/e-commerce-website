@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abokichi - Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="left">
+            <select id="currency-select">
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="INR">INR</option>
+            </select>
+            <span><i class="fas fa-map-marker-alt"></i> Stores</span>
+        </div>
+        <div class="right"><span>Login/Register</span></div>
+    </div>
+    
+    <nav>
+        <div class="logo"><a href="index.html">ABOKICHI</a></div>
+        <ul class="nav-links">
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Recipes</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fas fa-search" id="search-icon-btn" style="cursor: pointer;"></i>
+            
+            <i class="far fa-heart"></i>
+            <a href="cart.html" class="cart-icon">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cart-count">0</span>
+            </a>
+        </div>
+        
+        <div id="search-container" class="search-container">
+            <input type="text" id="search-input" placeholder="Search products...">
+        </div>
+    </nav>
+
+    <div class="main-content-wrapper container">
+        <div class="category-banner">
+            <img src="images/products-head.jpg" alt="Banner">
+            <h2 class="centered-text">PRODUCTS</h2>
+        </div>
+
+        <div class="shop-controls">
+            <h3>Products (<span id="product-total">0</span>)</h3>
+            <div class="controls-right">
+                <button id="filter-toggle-btn" class="filter-btn"><i class="fas fa-filter"></i> Filter</button>
+                
+                <div class="view-toggle">
+                    <i id="view-grid-btn" class="fas fa-th-large active"></i>
+                    <i id="view-list-btn" class="fas fa-list"></i>
+                </div>
+                
+                <div class="sort-wrapper">
+                    <label>Sort By:</label>
+                    <select id="sort-select">
+                        <option value="az">Alphabetically, A-Z</option>
+                        <option value="za">Alphabetically, Z-A</option>
+                        <option value="low-high">Price: Low to High</option>
+                        <option value="high-low">Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="shop-layout">
+            <aside id="shop-sidebar" class="sidebar">
+                <div class="filter-group">
+                    <h4>Categories</h4>
+                    <label><input type="checkbox" name="category" value="condiment"> Chili oil/Okazu</label>
+                    <label><input type="checkbox" name="category" value="soup"> Miso Soup</label>
+                    <label><input type="checkbox" name="category" value="drink"> Instant Matcha</label>
+                </div>
+                
+                <div class="filter-group">
+                    <h4>Type</h4>
+                    <label><input type="checkbox" name="type" value="single"> Single Pack</label>
+                    <label><input type="checkbox" name="type" value="set"> Multi Set</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Rating</h4>
+                    <label><input type="checkbox" name="rating" value="5"> 5 Stars</label>
+                    <label><input type="checkbox" name="rating" value="4"> 4 Stars & up</label>
+                </div>
+            </aside>
+
+            <main id="product-grid" class="product-grid">
+                </main>
+        </div>
+    </div>
+
+    <div class="features-bar">
+        <span><i class="fas fa-check-circle"></i> Vegan</span>
+        <span><i class="fas fa-check-circle"></i> KETO-friendly</span>
+        <span><i class="fas fa-check-circle"></i> Non-GMO</span>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Init logic for listing page
+        window.addEventListener('DOMContentLoaded', () => {
+            renderProducts(productsData);
+            setupShopControls(); // Hook up buttons
+        });
+    </script>
+</body>
+</html>

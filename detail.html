@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    
+    <div class="top-bar">
+        <div class="left">
+            <select id="currency-select">
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="INR">INR</option>
+            </select>
+        </div>
+    </div>
+
+    <nav>
+        <div class="logo"><a href="index.html">ABOKICHI</a></div>
+        <ul class="nav-links">
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="#">Our Story</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="cart.html" class="cart-icon">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <div class="container detail-container">
+        <div class="breadcrumb">Shop > <span id="bread-name">Product</span></div>
+        
+        <div class="product-detail-wrapper">
+            <div class="detail-images">
+                <img id="main-img" src="" alt="Product">
+                <div class="thumbnails">
+                    <img src="https://placehold.co/100" class="thumb">
+                    <img src="https://placehold.co/100" class="thumb">
+                </div>
+            </div>
+
+            <div class="detail-info">
+                <h1 id="p-title">Product Name</h1>
+                <div class="price-box">
+                    <span id="p-price" class="current-price">$0.00</span>
+                    <span id="p-old-price" class="old-price">$0.00</span>
+                </div>
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <span>32 Reviews</span>
+                </div>
+                
+                <p id="p-desc" class="desc-text">Description goes here.</p>
+
+                <div class="action-buttons">
+                    <button id="add-to-cart" class="btn-outline">ADD TO CART</button>
+                    <button id="buy-now" class="btn-black">Buy Now</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="product-tabs">
+            <ul class="tab-links">
+                <li class="active">DESCRIPTION</li>
+                <li>REVIEWS</li>
+                <li>VIDEOS</li>
+            </ul>
+            <div class="tab-content">
+                <p>Detailed product description text would go here.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            loadProductDetail();
+        });
+    </script>
+</body>
+</html>
